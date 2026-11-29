@@ -7,8 +7,8 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=661eebe at=2026-11-28 -->
-_Written 2026-11-28 from commits through 661eebe, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=e9a78fa at=2026-11-29 -->
+_Written 2026-11-29 from commits through e9a78fa, plan documents, issues and session summaries, and the work view._
 
 **Next**
 nothing
@@ -17,33 +17,20 @@ nothing
 nothing
 
 **Context for the above**
-- A ruling recorded through trove's rule tool from the docket in a docs/ui session (decision
-  `b2695f15-b0c8-496e-8822-85b7be251185`) drops the claude-mem pgvector PR: open no PR, because
-  upstream merged its own pgvector search in PR 5001 and trove replaced claude-mem. It removes
-  the former Next 1 and answers the question of whether PR 5001 left anything for that PR
-  (memory, 2026-11-27).
-- 2026-11-15, issue #1 (https://github.com/rich-murphey/trove-search-eval/issues/1): ruled
-  2026-11-15, `TROVE_RRF_K=5` in trove's live.env. Recorded in `docs/search-quality.md`
-  (commit `689d1ee4`). The issue was closed 2026-11-19, citing a measurement in trove#227.
-- 2026-10-23: upstream merged pgvector search as PR 5001 (46 commits). 2026-10-20, 9e4f313a8:
-  `pr/pgvector-search` was rebased onto it; the draft `pr.md` still cites stale hashes.
-- 2026-11-06 (memory): PR 5001 was merged from head branch `pr/pgvector-core`, not
-  `pr/pgvector-search`. rich-murphey/claude-mem#1 was closed as merged upstream with sibling PRs,
-  and the upstream issue was never filed. No diff of what is left is recorded.
-- 2026-11-03 (memory), a759f030a: `pr/pgvector-search` was the only claude-mem branch left, with
-  no PR opened; this tip is checked out in the `granite` worktree. The `pgvector-upstream` worktree
-  (`~/wt/claude-mem/pgvector-upstream`) is on c8b2b3c1c, which descends from it with three extra
-  commits (onnxruntime-node pin, docs fix, per-prompt semantic injection); do not diff from there.
-- 2026-11-06, 9f0774d: the judge-run check ran on `claude -p` (Claude Sonnet 5.5) and agreed on
-  39 of 40 verdicts; rows are in `results/judge/check.tsv`. Issue #2 is closed.
+- 2026-11-27 (memory), decision `b2695f15`: trove's rule tool drops the claude-mem pgvector
+  PR; open no PR because upstream merged its own pgvector search in PR 5001 and trove
+  replaced claude-mem. This removes the former Next 1 and settles n-601958.
+- 2026-11-06, `9f0774d`: the judge-run check ran on `claude -p` (Claude Sonnet 5.5)
+  and agreed on 39 of 40 verdicts; rows are in `results/judge/check.tsv`. Issue #2 is
+  closed.
 
 **Open questions**
-- <a id="n-c7ce65"></a>Should a person also read the 40 check rows in `results/judge/check.tsv`,
-  since a second model and not a human did the check? Stage: asked 2026-11-06. No
-  recommendation recorded.
-- <a id="n-d504bb"></a>Which release should GitHub mark as Latest, v4 or v5? The README has no
-  rule, and the last session set v4 back to Latest only for that reason. Stage: open since
-  2026-11-05. No recommendation recorded.
+- <a id="n-c7ce65"></a>Should a person also read the 40 check rows in
+  `results/judge/check.tsv`, since a second model and not a human did the check?
+  Stage: asked 2026-11-06. No recommendation recorded.
+- <a id="n-d504bb"></a>Which release should GitHub mark as Latest, v4 or v5?
+  The README has no rule, and the last session set v4 back to Latest only for that reason.
+  Stage: open since 2026-11-05. No recommendation recorded.
 <!-- status:end -->
 
 The first question it answers is which embedding model claude-mem should use.
