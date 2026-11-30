@@ -7,8 +7,8 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=e9a78fa at=2026-11-29 -->
-_Written 2026-11-29 from commits through e9a78fa, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=ea7ec72 at=2026-11-30 -->
+_Written 2026-11-30 from commits through ea7ec72, plan documents, issues and session summaries, and the work view._
 
 **Next**
 nothing
@@ -17,17 +17,16 @@ nothing
 nothing
 
 **Context for the above**
-- 2026-11-27 (memory), decision `b2695f15`: trove's rule tool drops the claude-mem pgvector
-  PR; open no PR because upstream merged its own pgvector search in PR 5001 and trove
-  replaced claude-mem. This removes the former Next 1 and settles n-601958.
-- 2026-11-06, `9f0774d`: the judge-run check ran on `claude -p` (Claude Sonnet 5.5)
-  and agreed on 39 of 40 verdicts; rows are in `results/judge/check.tsv`. Issue #2 is
-  closed.
+- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`. Issue
+  [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) was closed 2026-11-19, citing the
+  RRF k=5 measurement in trove#227.
+- <a id="n-c7ce65"></a>2026-11-28, ruling on issue
+  [#2](https://github.com/rich-murphey/trove-search-eval/issues/2): no person reads the 40 rows in
+  `results/judge/check.tsv`; the second model's check (39 of 40 agreed, `9f0774d`) is enough.
+- 2026-11-27 (memory), decision `b2695f15`: open no claude-mem pgvector PR, because upstream
+  merged its own search in PR 5001 and trove replaced claude-mem.
 
 **Open questions**
-- <a id="n-c7ce65"></a>Should a person also read the 40 check rows in
-  `results/judge/check.tsv`, since a second model and not a human did the check?
-  Stage: asked 2026-11-06. No recommendation recorded.
 - <a id="n-d504bb"></a>Which release should GitHub mark as Latest, v4 or v5?
   The README has no rule, and the last session set v4 back to Latest only for that reason.
   Stage: open since 2026-11-05. No recommendation recorded.
