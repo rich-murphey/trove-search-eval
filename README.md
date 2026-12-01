@@ -7,8 +7,8 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=ea7ec72 at=2026-11-30 -->
-_Written 2026-11-30 from commits through ea7ec72, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=224e5b3 at=2026-12-01 -->
+_Written 2026-12-01 from commits through 224e5b3, plan documents, issues and session summaries, and the work view._
 
 **Next**
 nothing
@@ -17,14 +17,15 @@ nothing
 nothing
 
 **Context for the above**
-- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`. Issue
-  [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) was closed 2026-11-19, citing the
-  RRF k=5 measurement in trove#227.
+- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`. The gain is expected but not
+  yet measured on trove, since the measurement used claude-mem's two-leg hybrid. Issue
+  [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) was closed 2026-11-19, citing
+  trove#227.
 - <a id="n-c7ce65"></a>2026-11-28, ruling on issue
   [#2](https://github.com/rich-murphey/trove-search-eval/issues/2): no person reads the 40 rows in
   `results/judge/check.tsv`; the second model's check (39 of 40 agreed, `9f0774d`) is enough.
-- 2026-11-27 (memory), decision `b2695f15`: open no claude-mem pgvector PR, because upstream
-  merged its own search in PR 5001 and trove replaced claude-mem.
+- <a id="n-601958"></a>2026-11-27 (memory), decision `b2695f15`: open no claude-mem pgvector PR,
+  because upstream merged its own search in PR 5001 and trove replaced claude-mem.
 
 **Open questions**
 - <a id="n-d504bb"></a>Which release should GitHub mark as Latest, v4 or v5?
