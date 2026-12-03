@@ -7,8 +7,8 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=8971813 at=2026-12-02 -->
-_Written 2026-12-02 from commits through 8971813, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=70be788 at=2026-12-03 -->
+_Written 2026-12-03 from commits through 70be788, plan documents, issues and session summaries, and the work view._
 
 **Next**
 nothing
@@ -17,19 +17,20 @@ nothing
 nothing
 
 **Context for the above**
-- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`. The gain is expected but not
-  yet measured on trove, since the measurement used claude-mem's two-leg hybrid. Issue
+- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`, set in dv's live.env
+  (backup `live.env.bak-20261115-rrf-k`), with trove@live restarted. The gain is expected but not
+  yet measured on trove, because the measurement used claude-mem's two-leg hybrid. Issue
   [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) was closed 2026-11-19, citing
   trove#227.
 - <a id="n-c7ce65"></a>2026-11-28, ruling on issue
   [#2](https://github.com/rich-murphey/trove-search-eval/issues/2): no person reads the 40 rows in
-  `results/judge/check.tsv`; the second model's check (39 of 40 agreed, `9f0774d`) is enough.
-- <a id="n-601958"></a>2026-11-27 (memory), decision `b2695f15`: open no claude-mem pgvector PR,
-  because upstream merged its own search in PR 5001 and trove replaced claude-mem.
+  `results/judge/check.tsv`. The second model's check (39 of 40 agreed, `9f0774d`) is enough.
+- <a id="n-601958"></a>2026-11-27, ruling: open no claude-mem pgvector PR. Upstream merged its own
+  search in PR 5001, and trove replaced claude-mem.
 
 **Open questions**
 - <a id="n-d504bb"></a>Which release should GitHub mark as Latest, v4 or v5?
-  The README has no rule, and the last session set v4 back to Latest only for that reason.
+  The README has no rule. The last session set v4 back to Latest only for that reason.
   Stage: open since 2026-11-05. No recommendation recorded.
 <!-- status:end -->
 
