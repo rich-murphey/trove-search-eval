@@ -7,8 +7,8 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=be17107 at=2026-12-04 -->
-_Written 2026-12-04 from commits through be17107, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=2847376 at=2026-12-05 -->
+_Written 2026-12-05 from commits through 2847376, plan documents, issues and session summaries, and the work view._
 
 **Next**
 nothing
@@ -17,16 +17,24 @@ nothing
 nothing
 
 **Context for the above**
-- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`,
-  set in dv's live.env (backup `live.env.bak-20261115-rrf-k`), with trove@live restarted.
-  The gain is expected but not yet measured on trove, because the measurement used
-  claude-mem's two-leg hybrid. Issue
+- ruled 2026-11-15, not yet recorded: trove runs with `TROVE_RRF_K=5`, set in dv's live.env
+  (was unset, default 60; backup `live.env.bak-20261115-rrf-k`), with trove@live restarted
+  through the restart gate and deploy lock. The gain is expected but not yet measured on trove:
+  the measurement used claude-mem's two-leg hybrid, and trove fuses more legs at every RRF
+  step (search.rs, semantic.rs). Issue
   [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) was closed 2026-11-19,
   citing trove#227.
-- Ruling on n-d504bb: mark v5 as Latest. The previous session had set
-  v4 back to Latest only because the README had no rule. n-d504bb is done:
-  `gh release edit v5 --repo rich-murphey/trove-search-eval --latest` ran, and the
-  release list shows v5 with the Latest label and v4 without it (memory, 2026-12-03).
+- 2026-12-03, ruling on n-d504bb: mark v5 as Latest. A session had set v4 back to Latest only
+  because the README had no rule. This is done:
+  `gh release edit v5 --repo rich-murphey/trove-search-eval --latest` ran, and the release list
+  shows v5 as Latest and v4 without the label.
+- 2026-11-28, ruling on n-c7ce65 (issue
+  [#2](https://github.com/rich-murphey/trove-search-eval/issues/2), closed 2026-11-06):
+  no person reads the 40 rows in results/judge/check.tsv. The second model's check
+  (39 of 40 agreed, 9f0774d) is enough.
+- 2026-11-27, ruling on n-601958: open no claude-mem pgvector PR. Upstream merged its own search
+  in PR 5001, and trove replaced claude-mem. This also settles the parked n-de9865
+  (open or drop that PR).
 
 **Open questions**
 none
