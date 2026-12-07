@@ -7,8 +7,8 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=7cbbdb2 at=2026-12-06 -->
-_Written 2026-12-06 from commits through 7cbbdb2, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=41d6bb2 at=2026-12-07 -->
+_Written 2026-12-07 from commits through 41d6bb2, plan documents, issues and session summaries, and the work view._
 
 **Next**
 nothing
