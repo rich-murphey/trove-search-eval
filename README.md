@@ -7,30 +7,23 @@ result can be checked in minutes rather than recomputed in hours.
 
 ## Where this stands
 
-<!-- status:begin sha=41d6bb2 at=2026-12-07 -->
-_Written 2026-12-07 from commits through 41d6bb2, plan documents, issues and session summaries, and the work view._
+<!-- status:begin sha=97c7c08 at=2026-12-09 -->
+_Generated 2026-12-09 from trove: each open item's status record, and the repo's Context and Pinned records._
 
 **Next**
-nothing
 
-**Waiting on**
-nothing
-
-**Context for the above**
-- ruled 2026-11-15, not yet recorded: `TROVE_RRF_K=5` in dv's live.env; issue
-  [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) closed 2026-11-19
-  citing trove#227.
-- 2026-12-03, ruling on n-d504bb: mark v5 as Latest. `gh release edit v5 --latest`
-  ran; v5 is Latest and v4 is not.
-- 2026-11-28, ruling on n-c7ce65 (issue
-  [#2](https://github.com/rich-murphey/trove-search-eval/issues/2), closed 2026-11-06):
-  no person reads the 40 rows in results/judge/check.tsv; the second model's check
-  (39 of 40 agreed, 9f0774d) is enough.
-- 2026-11-27, ruling on n-601958: open no claude-mem pgvector PR. Upstream merged
-  PR 5001 and trove replaced claude-mem; this also settles n-de9865.
+Nothing open has a status record.
 
 **Open questions**
+
 none
+
+**Context for the above**
+
+- ruled 2026-11-15, not yet recorded: `TROVE_RRF_K=5` in dv's live.env; issue [#1](https://github.com/rich-murphey/trove-search-eval/issues/1) closed 2026-11-19 citing trove#227.
+- 2026-12-03, ruling on n-d504bb: mark v5 as Latest. `gh release edit v5 --latest` ran; v5 is Latest and v4 is not.
+- 2026-11-28, ruling on n-c7ce65 (issue [#2](https://github.com/rich-murphey/trove-search-eval/issues/2), closed 2026-11-06): no person reads the 40 rows in results/judge/check.tsv; the second model's check (39 of 40 agreed, 9f0774d) is enough.
+- 2026-11-27, ruling on n-601958: open no claude-mem pgvector PR. Upstream merged PR 5001 and trove replaced claude-mem; this also settles n-de9865.
 <!-- status:end -->
 
 The first question it answers is which embedding model claude-mem should use.
